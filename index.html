@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAB FAT</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #004aad, #0078ff);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.8rem;
+      padding: 2.5rem;
+      flex: 1;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .icon {
+      font-size: 3rem;
+      color: #0078ff;
+      margin-bottom: 1rem;
+    }
+     .card a{
+       margin-top:30px;
+      }
+.card b {
+margin- top:30 px;
+}
+
+    .card h2 {
+      color: #004aad;
+      margin-bottom: 0.3rem;
+    }
+
+    .card h3 {
+      color: #0078ff;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0078ff;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #004aad;
+    }
+
+    footer {
+      text-align: center;
+      background: #004aad;
+      color: white;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LAB FAT</h1>
+    <p>Department of Ethics & Values | VIT-AP University</p>
+
+
+  </header>
+
+  <section class="topics">
+    <div class="card">
+      <div class="icon"><i class="fas fa-scale-balanced"></i></div>
+      <h2>1️⃣ Infographic: Ethical Decision-Making</h2>
+      <h3>Personal vs. Professional Contexts</h3>
+      <p>Design an infographic comparing ethical decision-making in personal and professional contexts.</p>
+      <a href="infographic.html" class="btn">Start Working</a>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fas fa-video"></i></div>
+      <h2>2️⃣ Video Assignment</h2>
+      <h3>A Modern-Day Story of Non-Violence</h3>
+      <p>Create a short video showing how Gandhian principles of non-violence can resolve modern conflicts peacefully.</p>
+      <a href="video.html" class="btn">Start Working</a>
+    </div>
+
+    <div class="card">
+   <div class="icon"><i class="fas fa-heart in hands"></i></div>
+     <h2>3️⃣ Campaign: Break Free</h2>
+
+         <h3>Against Alcoholism, Smoking, and Peer Pressure</h3>
+      <p>Launch a creative campaign promoting awareness about addiction and the importance of independent choices.</p>
+      <a href="campaign.html" class="btn">Start Working</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>📚 For LAB FAT | Department of Ethics & Values | VIT-AP University</p>
+  </footer>
+</body>
+</html>
